@@ -80,6 +80,7 @@ and benefit from the underlying hardware.
 | [5.3](5.3-Release-notes)   | SN3700 in GA, PTP support for Spectrum based switches, match on ingress device                                             |
 | 5.4                        | Packet drops monitoring, CPU port's shared buffer occupancy monitoring                                                     |
 | 5.5                        | Layer 3 packet drops and exceptions monitoring                                                                             |
+| 5.6                        | Tunnel packet drops and exceptions monitoring                                                                              |
 
 Reporting Issues
 ----------------
