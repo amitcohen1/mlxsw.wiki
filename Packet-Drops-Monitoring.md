@@ -35,6 +35,7 @@ software or hardware data path.
 |:--------------:|:---------------------------------------------------------- |
 | **5.4**        | Layer 2 drops                                              |
 | **5.5**        | Layer 3 drops and exceptions                               |
+| **5.6**        | Tunnel drops and exceptions                                |
 
 **Note:** `devlink-trap` support is available in `iproute2` version 5.4
 and onwards. Please refer to [these][14] [sections][15] for instructions
