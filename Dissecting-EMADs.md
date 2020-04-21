@@ -31,12 +31,12 @@ Messages Monitoring][2] page.
 
 Dissect packets with Wireshark:
 -------------------------------
-#### Load EMAD dissector to Wireshark (should be done once):
+### Load EMAD dissector to Wireshark (should be done once):
 Our dissector may be found in the following repository in Debugging/EMADs
 folder: https://github.com/Mellanox/mlxsw.git
 The dissector named "emad_dissector.lua"
 
-### For Windows users:
+#### For Windows users:
 1. Download latest stable release of Wireshark. It can be found here:
    https://www.wireshark.org/download.html
 2. Open Wireshark, click Help → About Wireshark
@@ -45,7 +45,7 @@ The dissector named "emad_dissector.lua"
 5. Go to 'Plugins' tab
 6. Make sure that emad_dissector appears in the list
 
-### For Linux users:
+#### For Linux users:
 run 'wireshark -X lua_script:emad_dissector.lua'
 
 ### Load pcap file and dissect the packets:
