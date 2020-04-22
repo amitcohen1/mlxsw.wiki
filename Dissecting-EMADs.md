@@ -15,7 +15,10 @@ Record EMADs:
 Using a simple Python script called devlink-hwmsg.py it is possible to
 hook on the tracepoint devlink:devlink_hwmsg and convert the generated
 events into a PCAP file.
-The script may be found in the following repository in Debugging/EMADs folder:
+Using another Python script called bwz.py it is possible to filter the
+data and write the packets only, without TLV headers.
+
+The scripts may be found in the following repository in Debugging/EMADs folder:
 ```
 switch$ git clone https://github.com/Mellanox/mlxsw.git
 ```
@@ -34,7 +37,7 @@ Dissect packets with Wireshark:
 ### Load EMAD dissector to Wireshark (should be done once):
 Our dissector may be found in the following repository in Debugging/EMADs
 folder: https://github.com/Mellanox/mlxsw.git
-The dissector named "emad_dissector.lua"
+The dissector is called "emad_dissector.lua"
 
 #### For Windows users:
 1. Download latest stable release of Wireshark. It can be found here:
@@ -46,11 +49,24 @@ The dissector named "emad_dissector.lua"
 6. Make sure that emad_dissector appears in the list
 
 #### For Linux users:
-run 'wireshark -X lua_script:emad_dissector.lua'
-
+1. Download latest stable release of Wireshark:
+```
+$ sudo dnf install wireshark
+```
+2. Load the dissector in addition to the default Lua scripts:
+```
+$ wireshark -X lua_script:emad_dissector.lua
+```
 ### Load pcap file and dissect the packets:
+
+#### For Windows users:
 1. Open Wireshark, click File → Open
 2. Choose your pcap file
+
+#### For Linux users:
+```
+$ wireshark -r emad.pcap
+```
 
 Now you can see the payload of each packet:
 ![figure 1](pictures/wireshark_1.png)
