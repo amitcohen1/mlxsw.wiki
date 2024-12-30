@@ -100,7 +100,7 @@ and benefit from the underlying hardware.
 | [6.8](6.8-Release-notes)   | PCI reset, Compressed-FID Flooding mode |
 | [6.9](6.9-Release-notes)   | Nexthop group statistics |
 | [6.10](6.10-Release-notes) | Improve events processing performance |
-| 6.11                       | Hash seed configuration for multipath routing, Transceiver Module Firmware Flashing |
+| [6.11](6.11-Release-notes) | Hash seed configuration for multipath routing, Transceiver Module Firmware Flashing |
 
 Reporting Issues
 ----------------
